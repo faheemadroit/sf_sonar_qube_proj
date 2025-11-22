@@ -6,6 +6,9 @@
     <members>Contact</members>
     <members>Lead</members>
     <members>Opportunity</members>
+    <members>Course__c</members>
+    <members>Course_Attendee__c</members>
+    <members>Course_Delivery__c</members>
     <name>CustomObject</name>
   </types>
   <types>
@@ -25,7 +28,9 @@
     <name>PermissionSet</name>
   </types>
   <types>
-    <members>*</members>
+    <members>Admin</members>
+    <members>Read Only</members>
+    <members>Standard</members>
     <name>Profile</name>
   </types>
   <types>
